@@ -11,7 +11,7 @@ export const site = {
   description:
     "Try a streaming AI customer support chatbot built with Next.js 16 and the Vercel AI SDK 7. Answers shipping, returns and store questions instantly. Free open-source code.",
   url: siteUrl(),
-  author: { name: "Osama Ayub", url: "https://osama-ayubpersonal.vercel.app/" },
+  author: { name: "Osama Ayub", url: "https://osamaayubdev.vercel.app/" },
   repo: "https://github.com/osamaayub/nextjs-ai-chatbot",
   keywords: ["AI chatbot", "Next.js 16", "Vercel AI SDK", "AI SDK 7", "customer support chatbot", "OpenAI", "streaming chat", "React"],
 };
